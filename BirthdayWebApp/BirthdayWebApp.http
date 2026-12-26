@@ -1,0 +1,6 @@
+@BirthdayWebApp_HostAddress = http://localhost:5043
+
+GET {{BirthdayWebApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BirthdayService/BirthdayService.csproj" />
+  <Project Path="BirthdayWebApp/BirthdayWebApp.csproj" />
+</Solution>
